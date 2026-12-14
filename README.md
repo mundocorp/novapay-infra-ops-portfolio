@@ -19,10 +19,10 @@ and the previous admin was gone. The ask from the engineering lead: "Tell me wha
 - Had a second, independent `security-reviewer` agent review the runbook.
 
 ## Results
-- **6 operational risks found** and each one matched to a row of the platform's status page:
+- **5 operational risks found** and each one matched to a row of the platform's status page:
 
 | # | Risk | Evidence | Impact |
-|List|Description|Summary|Findings|
+|---|---|---|---|
 | 1 | Disk 93% full (a debug log that never stops) | `df -h` through SSM | When it fills, the payouts stop |
 | 2 | Payouts job scheduled twice | two timers in `/etc/cron.d` | Merchants paid twice: [$ amount] over [N] evenings |
 | 3 | SSH open to the internet with root login, and an old admin page on port 8081 with a default password | security group + `sshd` settings | Anyone could try to get in, or change where payouts go |

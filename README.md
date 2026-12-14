@@ -36,7 +36,7 @@ and the previous admin was gone. The ask from the engineering lead: "Tell me wha
 
 ## Evidence
 | What it shows | Screenshot |
-|Descrition|Evidence|
+|---|---|
 | The agent's plan and my approval | ![plan](01-plan-and-go.png) |
 | The agents and CLAUDE.md in the repo | ![agents](02-agents-and-claude-md.png) |
 | The read-only commands on the legacy server through SSM | ![ssm](03-ssm-commands.png) |

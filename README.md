@@ -26,7 +26,7 @@ and the previous admin was gone. The ask from the engineering lead: "Tell me wha
 | 1 | Disk 93% full (a debug log that never stops) | `df -h` through SSM | When it fills, the payouts stop |
 | 2 | Payouts job scheduled twice | two timers in `/etc/cron.d` | Merchants paid twice: [$ 1559.93] over [7] evenings |
 | 3 | SSH open to the internet with root login, and an old admin page on port 8081 with a default password | security group + `sshd` settings | Anyone could try to get in, or change where payouts go |
-| 4 | Backups stopped [N] days ago, and none ever left the server | backup folder + empty backups bucket | No way to recover the data |
+| 4 | Backups stopped [41] days ago, and none ever left the server | backup folder + empty backups bucket | No way to recover the data |
 | 5 | The API has no alarm | CloudWatch alarms | If checkout breaks, nobody is told |
 
 - **Incident runbook:** `RUNBOOK.md`, one card per risk (symptom, how to confirm, safe fix, how to verify, who to call),
